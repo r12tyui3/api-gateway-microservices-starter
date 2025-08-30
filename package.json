@@ -1,0 +1,26 @@
+{
+  "name": "api-gateway-microservices-starter",
+  "version": "1.0.0",
+  "description": "API Gateway Microservices Starter Project",
+  "scripts": {
+    "setup": "node setup.js",
+    "build:shared": "cd packages/shared && npm install && npm run build",
+    "build:api-gateway": "cd api-gateway && npm install && npm run build",
+    "build:auth": "cd services/auth-service && npm install && npm run build",
+    "build:catalog": "cd services/catalog-service && npm install && npm run build",
+    "build:order": "cd services/order-service && npm install && npm run build",
+    "build": "npm run build:shared && npm run build:api-gateway && npm run build:auth && npm run build:catalog && npm run build:order",
+    "start:api-gateway": "cd api-gateway && npm run start",
+    "start:auth": "cd services/auth-service && npm run start",
+    "start:catalog": "cd services/catalog-service && npm run start",
+    "start:order": "cd services/order-service && npm run start",
+    "start:dev:api-gateway": "cd api-gateway && npm run start:dev",
+    "start:dev:auth": "cd services/auth-service && npm run start:dev",
+    "start:dev:catalog": "cd services/catalog-service && npm run start:dev",
+    "start:dev:order": "cd services/order-service && npm run start:dev",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "author": "",
+  "license": "MIT"
+}
